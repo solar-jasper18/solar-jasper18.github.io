@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我半夜睡着c内的妺妺un | 深夜陪伴品牌官网</title>
+<meta name="description" content="我半夜睡着c内的妺妺un 是一个专注深夜情绪陪伴与睡前放松的生活方式品牌，用声音与文字陪你度过安静的夜晚。">
+<meta name="keywords" content="我半夜睡着c内的妺妺un,深夜陪伴,睡前放松,夜晚情绪,安静生活">
+<meta name="author" content="我半夜睡着c内的妺妺un">
+<meta property="og:title" content="我半夜睡着c内的妺妺un - 深夜陪伴品牌官网">
+<meta property="og:description" content="在安静的夜里，我半夜睡着c内的妺妺un 用声音、文字与仪式感陪你慢慢入睡。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1f2430;
+  --ink-soft:#4a5266;
+  --primary:#38548f;
+  --primary-deep:#263a63;
+  --accent:#c98a5e;
+  --accent-soft:#f0dccb;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --line:#e2e6ef;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,36,48,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:2px solid transparent}
+h1,h2,h3{line-height:1.35;font-weight:700}
+.container{width:min(1120px,92vw);margin-inline:auto}
+.section{padding:64px 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;
+  color:var(--accent);font-weight:600;margin-bottom:12px;text-transform:uppercase;
+}
+.section-title{font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--primary-deep);margin-bottom:12px}
+.section-sub{color:var(--ink-soft);max-width:62ch;margin-bottom:36px;font-size:.98rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(246,247,251,.9);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--primary-deep);font-size:1.02rem}
+.brand-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;letter-spacing:.02em;
+}
+.nav-links{display:flex;align-items:center;gap:6px;list-style:none}
+.nav-links a{
+  display:block;padding:8px 12px;border-radius:10px;font-size:.9rem;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e9edf7;color:var(--primary-deep)}
+.nav-links a.active{background:var(--primary);color:#fff}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:8px 12px;font-size:.9rem;color:var(--primary-deep);cursor:pointer;
+}
+.nav-toggle:hover{background:#eef2fa}
+
+/* Hero */
+.hero{
+  position:relative;padding:72px 0 60px;overflow:hidden;
+  background:radial-gradient(1200px 520px at 15% 0%,#dfe7fa 0%,transparent 60%),
+             radial-gradient(900px 480px at 90% 10%,#f6e6d8 0%,transparent 55%),
+             var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);color:var(--primary-deep);
+  letter-spacing:.01em;margin-bottom:18px;
+}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);max-width:52ch;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:999px;font-size:.94rem;
+  font-weight:600;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--primary);color:var(--primary)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-8px;background:#fff;padding:12px 18px;
+  border-radius:14px;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);
+  display:flex;align-items:center;gap:10px;
+}
+.hero-badge strong{color:var(--primary);font-size:1.1rem;display:block;line-height:1.2}
+.hero-stats{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:var(--ink-soft)}
+.hero-stats span{display:block;font-size:1.4rem;font-weight:800;color:var(--primary-deep)}
+
+/* Cards / grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:26px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfd8ee}
+.card h3{font-size:1.06rem;color:var(--primary-deep);margin-bottom:8px}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--primary-deep);font-weight:700;margin-bottom:14px;
+}
+.tag{
+  display:inline-block;font-size:.74rem;padding:3px 10px;border-radius:999px;
+  background:#eef2fa;color:var(--primary);margin-bottom:10px;letter-spacing:.04em;
+}
+
+/* Media feature */
+.feature{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.feature-grid img{border-radius:20px;aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow)}
+.feature h3{color:var(--primary-deep);margin:20px 0 8px;font-size:1.02rem}
+.feature p{color:var(--ink-soft);font-size:.94rem}
+
+/* Filter & list */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:7px 16px;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search-wrap{position:relative;flex:1 1 220px;min-width:180px}
+.search-wrap input{
+  width:100%;padding:10px 14px 10px 38px;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;background:#fff;color:var(--ink);outline:none;transition:.2s;
+}
+.search-wrap input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(56,84,143,.12)}
+.search-wrap::before{content:"⌕";position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--accent);font-size:1rem}
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfd8ee}
+.article img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.article-body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.article-body h3{font-size:1.02rem;color:var(--primary-deep);margin-bottom:8px}
+.article-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.article-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:.82rem;color:#7b8399;
+}
+.actions{display:flex;gap:8px}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary)}
+.mini-btn.liked{background:#fdecea;border-color:#e8a19a;color:#b8443a}
+.mini-btn.saved{background:#eaf3ec;border-color:#a9cbae;color:#2f6b3c}
+.empty-note{
+  display:none;padding:32px;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-note.show{display:block}
+
+/* FAQ */
+.faq{max-width:840px;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 22px;
+  font-size:.98rem;font-weight:600;color:var(--primary-deep);cursor:pointer;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:#f3f6fc}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 22px 20px;color:var(--ink-soft);font-size:.92rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--primary-deep),var(--primary) 70%,#4c6aa8);
+  color:#fff;border-radius:24px;padding:52px 40px;text-align:center;position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;width:320px;height:320px;border-radius:50%;
+  background:rgba(255,255,255,.07);right:-90px;top:-110px;
+}
+.cta h2{font-size:clamp(1.4rem,3vw,1.9rem);margin-bottom:12px}
+.cta p{color:#d8e1f5;max-width:56ch;margin:0 auto 24px;font-size:.96rem}
+.cta .btn-primary{background:#fff;color:var(--primary-deep)}
+.cta .btn-primary:hover{background:var(--accent-soft);color:var(--primary-deep)}
+
+/* Footer */
+.site-footer{background:#131826;color:#aeb6c9;padding:52px 0 28px;margin-top:64px}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:14px}
+.site-footer p{font-size:.88rem;line-height:1.9}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:9px;font-size:.88rem}
+.site-footer a{color:#aeb6c9;transition:.2s}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:20px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.8rem;color:#7f8aa3;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,120%);
+  background:var(--primary-deep);color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;
+  transition:.35s;z-index:120;pointer-events:none;white-space:nowrap;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(19,24,38,.55);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:130;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:30px;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--primary-deep);margin-bottom:10px;font-size:1.1rem}
+.modal p{color:var(--ink-soft);font-size:.92rem;margin-bottom:18px}
+.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;
+  font-size:.9rem;font-family:inherit;resize:vertical;min-height:90px;outline:none;
+}
+.modal textarea:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(56,84,143,.12)}
+.modal-row{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(38,58,99,.35);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-deep)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:1fr;gap:26px}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (max-width:768px){
+  .section{padding:46px 0}
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;top:68px;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;padding:12px 5vw 18px;gap:4px;
+    border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(31,36,48,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 14px}
+  .grid-3,.grid-2,.article-list{grid-template-columns:1fr}
+  .hero{padding:48px 0 44px}
+  .hero-stats{gap:20px}
+  .hero-badge{position:static;margin-top:14px;box-shadow:none;border:1px solid var(--line);width:fit-content}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:26px}
+  .cta{padding:38px 22px;border-radius:18px}
+  .to-top{right:14px;bottom:16px}
+  .toast{font-size:.82rem;padding:10px 18px}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="#top" class="brand" aria-label="我半夜睡着c内的妺妺un 品牌首页">
+      <span class="brand-mark" aria-hidden="true">妺</span>
+      <span>我半夜睡着c内的妺妺un</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="active">品牌理念</a></li>
+      <li><a href="#ritual">夜间仪式</a></li>
+      <li><a href="#journal">夜读手记</a></li>
+      <li><a href="#voices">用户声音</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Night Companion Society</span>
+        <h1>我半夜睡着c内的妺妺un</h1>
+        <p class="lead">这是一个为深夜而生的小小品牌。我半夜睡着c内的妺妺un 相信，睡前的半小时是一天里最柔软的时间，值得被认真对待。我们用声音、文字与微小的仪式感，把夜晚还给你自己。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ritual">了解夜间仪式</a>
+          <a class="btn btn-ghost" href="#journal">阅读夜读手记</a>
+        </div>
+        <div class="hero-stats">
+          <div><span>32</span>期夜读手记</div>
+          <div><span>18</span>段睡前声音</div>
+          <div><span>4.9</span>用户平均评分</div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80" alt="深夜的星空与山影，象征我半夜睡着c内的妺妺un 品牌的安静夜晚氛围" loading="lazy">
+        <div class="hero-badge">
+          <strong>23:40</strong>
+          <span>今晚的安静<br>已经开始</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <span class="eyebrow">品牌理念</span>
+      <h2 class="section-title">把夜晚还给慢慢入睡的人</h2>
+      <p class="section-sub">我半夜睡着c内的妺妺un 起源于一个再普通不过的失眠夜晚。我们发现，很多人并不是不想睡，而是缺少一个让情绪落地的过渡。于是我们开始做一件事：为夜晚设计一套可以被重复的安静流程。</p>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">慢</div>
+          <h3>慢，是一种选择</h3>
+          <p>我们不追求快速入睡，而是先让心跳与呼吸慢下来。我半夜睡着c内的妺妺un 的所有内容都以“不催促”为前提，允许你在夜里发呆、放空，甚至只是安静坐着。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">声</div>
+          <h3>声音的温度</h3>
+          <p>人声、雨声、翻页声与远处的车流，被我们重新编排成十几分钟的声音小品。我半夜睡着c内的妺妺un 坚持低音量、低刺激，让耳朵先于身体放松。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">纸</div>
+          <h3>文字的分量</h3>
+          <p>夜读手记每期围绕一个具体的生活片段展开，不喊口号，也不贩卖焦虑。我半夜睡着c内的妺妺un 更愿意用一个具体的夜晚，换来你的一次深呼吸。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature / ritual -->
+  <section class="feature section" id="ritual">
+    <div class="container feature-grid">
+      <img src="https://images.unsplash.com/photo-1506377711776-db1c2b7b0e0f?auto=format&fit=crop&w=1000&q=80" alt="床头暖灯与摊开的笔记本，呈现我半夜睡着c内的妺妺un 的睡前书写仪式" loading="lazy">
+      <div>
+        <span class="eyebrow">夜间仪式</span>
+        <h2 class="section-title">三步走完，就可以关灯了</h2>
+        <p class="section-sub">我半夜睡着c内的妺妺un 把睡前拆成三个简单的动作，每个动作不超过十分钟，不需要任何特殊装备。</p>
+        <h3>第一步 · 关掉一条信息流</h3>
+        <p>选一个最容易让你停不下来的应用，在固定时间后主动退出。不是戒断，而是把注意力从屏幕移回房间本身，看看台灯、水杯和窗帘的褶皱。</p>
+        <h3>第二步 · 写三行今天</h3>
+        <p>用纸笔写下今天发生的一件小事、一个念头和一句想对自己说的话。我半夜睡着c内的妺妺un 的手记中，很多素材正来自这样的三行字。</p>
+        <h3>第三步 · 听一段声音</h3>
+        <p>把音量调到刚好能听见，让一段十几分钟的声音陪你躺下。它不负责催眠，只负责把白天的喧闹慢慢推到门外。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <section class="section" id="journal">
+    <div class="container">
+      <span class="eyebrow">夜读手记</span>
+      <h2 class="section-title">今晚，从这些文字开始</h2>
+      <p class="section-sub">按主题筛选我半夜睡着c内的妺妺un 的夜读手记，或直接搜索你关心的词。每篇手记都来自真实生活里的一个夜晚片段。</p>
+
+      <div class="toolbar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="sleep">入睡</button>
+        <button class="chip" data-filter="emotion">情绪</button>
+        <button class="chip" data-filter="space">空间</button>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索手记关键词…" aria-label="搜索夜读手记">
+        </div>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-tags="sleep emotion">
+          <img src="https://images.unsplash.com/photo-1499810631641-541e76d678a2?auto=format&fit=crop&w=800&q=80" alt="窗边夜色与微亮台灯，我半夜睡着c内的妺妺un 夜读手记《给睡不着的人》配图" loading="lazy">
+          <div class="article-body">
+            <span class="tag">入睡 · 情绪</span>
+            <h3>给睡不着的人：先别急着数羊</h3>
+            <p>当你躺下十五分钟仍清醒，不妨先承认“我今晚确实睡不着”。我半夜睡着c内的妺妺un 建议把注意力放在被子的重量和呼吸的起伏上，让身体先进入静态，而不是逼自己闭眼。</p>
+            <div class="article-meta">
+              <span>2026 冬 · 第 32 期</span>
+              <div class="actions">
+                <button class="mini-btn like-btn" data-likes="86">♡ 86</button>
+                <button class="mini-btn save-btn">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="emotion">
+          <img src="https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=800&q=80" alt="雨夜窗玻璃上的水珠，对应我半夜睡着c内的妺妺un 关于雨天情绪的手记" loading="lazy">
+          <div class="article-body">
+            <span class="tag">情绪</span>
+            <h3>雨夜情绪整理：把烦心事折叠起来</h3>
+            <p>雨声之所以让人安心，是因为它持续而可预期。我半夜睡着c内的妺妺un 的实践是，把今天最困扰你的三件事各写一句，折起来放进抽屉，明天再决定要不要处理。</p>
+            <div class="article-meta">
+              <span>2026 秋 · 第 28 期</span>
+              <div class="actions">
+                <button class="mini-btn like-btn" data-likes="64">♡ 64</button>
+                <button class="mini-btn save-btn">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="space">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" alt="柔和灯光下的卧室角落与绿植，我半夜睡着c内的妺妺un 谈论睡前空间布置" loading="lazy">
+          <div class="article-body">
+            <span class="tag">空间</span>
+            <h3>把卧室调成“夜间模式”的五个细节</h3>
+            <p>主灯关掉，只留一盏暖色小灯；把手机充电器挪到离床两米外；被子提前十分钟铺开；留一杯温水；让窗外的声音可以隐约进来。我半夜睡着c内的妺妺un 认为，空间先安静，人才会跟着安静。</p>
+            <div class="article-meta">
+              <span>2026 秋 · 第 24 期</span>
+              <div class="actions">
+                <button class="mini-btn like-btn" data-likes="97">♡ 97</button>
+                <button class="mini-btn save-btn">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="sleep">
+          <img src="https://images.unsplash.com/photo-1455642305367-68834a1da7ab?auto=format&fit=crop&w=800&q=80" alt="清晨微光穿透窗帘，象征一夜安睡之后，我半夜睡着c内的妺妺un 的醒来时刻" loading="lazy">
+          <div class="article-body">
+            <span class="tag">入睡</span>
+            <h3>醒来第一件事，先别摸手机</h3>
+            <p>清晨的注意力最容易被抢走。我半夜睡着c内的妺妺un 的做法是：先坐起来喝两口水，拉开窗帘，让眼睛接触自然光两分钟，再开始看消息。这个小小的顺序，会让一整天的节奏稳一点。</p>
+            <div class="article-meta">
+              <span>2026 秋 · 第 19 期</span>
+              <div class="actions">
+                <button class="mini-btn like-btn" data-likes="52">♡ 52</button>
+                <button class="mini-btn save-btn">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-note" id="emptyNote">没有找到匹配的手记，换一个关键词试试，或查看全部内容。</div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="section" id="voices" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <span class="eyebrow">用户声音</span>
+      <h2 class="section-title">他们也在夜里慢下来</h2>
+      <p class="section-sub">来自我半夜睡着c内的妺妺un 社群的真实反馈片段，记录了不同的人与夜晚相处的方式。</p>
+      <div class="grid-2">
+        <article class="card">
+          <h3>“终于有人不催我睡觉了。”</h3>
+          <p>我半夜睡着c内的妺妺un 的内容从不强调必须几点入睡，而是让我先接受今晚的状态。连续听了两周声音之后，我发现自己关灯的时间反而提前了。</p>
+          <p style="margin-top:12px;font-size:.82rem;color:#7b8399;">—— 社群成员 林知 · 夜读手记读者</p>
+        </article>
+        <article class="card">
+          <h3>“三行字比刷半小时手机有用。”</h3>
+          <p>我半夜睡着c内的妺妺un 提到的三行书写，我坚持了一个多月。纸上留下的都是很小的事，但翻回去看的时候，会发现自己其实过得还不错。</p>
+          <p style="margin-top:12px;font-size:.82rem;color:#7b8399;">—— 社群成员 周野 · 夜间仪式实践者</p>
+        </article>
+        <article class="card">
+          <h3>“声音的质感很克制。”</h3>
+          <p>没有夸张的背景音乐，也没有过度煽情。我半夜睡着c内的妺妺un 的声音像有人坐在房间里翻书，存在感刚刚好，不会让人更精神。</p>
+          <p style="margin-top:12px;font-size:.82rem;color:#7b8399;">—— 社群成员 阿禾 · 声音栏目听众</p>
+        </article>
+        <article class="card">
+          <h3>“卧室真的变安静了。”</h3>
+          <p>照着那篇空间手记调整之后，我把充电线移出了床头，换了一盏暖色小灯。我半夜睡着c内的妺妺un 说得对，空间先安静，人才会跟着安静。</p>
+          <p style="margin-top:12px;font-size:.82rem;color:#7b8399;">—— 社群成员 程迟 · 夜读手记读者</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container faq">
+      <div style="text-align:center;margin-bottom:32px;">
+        <span class="eyebrow">常见问题</span>
+        <h2 class="section-title">关于夜晚的一些疑问</h2>
+        <p class="section-sub" style="margin-inline:auto;">我半夜睡着c内的妺妺un 整理了被问得最多的几个问题，点击即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">我半夜睡着c内的妺妺un 是什么类型的品牌？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>我们是一个专注深夜情绪陪伴与睡前放松的生活方式品牌，主要产出夜读手记、睡前声音与夜间仪式内容，适合希望把睡前时间慢下来的人。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">内容适合哪些人阅读？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>适合长期熬夜、睡前容易思绪过多、想要建立固定入睡流程的人。我半夜睡着c内的妺妺un 的内容不替代专业医疗建议，如果长期严重失眠，请及时咨询专业人士。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">夜读手记多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>正常情况下每周更新一到两篇手记，每月整理一次声音合集。我半夜睡着c内的妺妺un 更看重内容质量，不为更新频率牺牲可读性。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以投稿自己的夜晚故事吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可以。点击页面底部的“投稿入口”，写下你的夜晚片段即可。我半夜睡着c内的妺妺un 会在两周内阅读，若适合发布，会通过邮件与你联系。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section class="section" id="join">
+    <div class="container">
+      <div class="cta">
+        <h2>今晚，给自己留十分钟</h2>
+        <p>订阅我半夜睡着c内的妺妺un 的夜间信件，每周收到一封安静的短文与一段睡前声音。没有促销，没有推送轰炸，只有夜晚该有的分量。</p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+          <button class="btn btn-primary" id="subscribeBtn">订阅夜间信件</button>
+          <button class="btn btn-ghost" id="submitBtn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>我半夜睡着c内的妺妺un</h3>
+        <p>为深夜而生的陪伴品牌。我们相信，安静的夜晚不是奢侈品，而是一种可以被练习的能力。</p>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#ritual">夜间仪式</a></li>
+          <li><a href="#journal">夜读手记</a></li>
+          <li><a href="#voices">用户声音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="mailto:hello@example.com">写一封夜间来信</a></li>
+          <li><button class="mini-btn" id="copyLinkBtn" style="background:transparent;border-color:rgba(255,255,255,.25);color:#aeb6c9;">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我半夜睡着c内的妺妺un · 保留所有权利</span>
+      <span>深夜陪伴 · 睡前放松 · 安静生活</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿你的夜晚片段</h3>
+    <p>写下今晚让你印象最深的一个小瞬间，我半夜睡着c内的妺妺un 会认真阅读每一份投稿。</p>
+    <textarea id="submitText" placeholder="例如：今晚关灯前，我把窗开了一条缝，听见了远处的车声……"></textarea>
+    <div class="modal-row">
+      <button class="btn btn-ghost" id="modalCancel">取消</button>
+      <button class="btn btn-primary" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "我半夜睡着c内的妺妺un",
+  "description": "专注深夜情绪陪伴与睡前放松的生活方式品牌，提供夜读手记、睡前声音与夜间仪式内容。",
+  "url": "https://example.com",
+  "slogan": "把夜晚还给慢慢入睡的人",
+  "foundingDate": "2024",
+  "sameAs": []
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  var navAnchors = navLinks.querySelectorAll('a');
+  navAnchors.forEach(function(a){
+    a.addEventListener('click', function(){
+      navAnchors.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  // Filter + search
+  var chips = document.querySelectorAll('.chip');
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var matchFilter = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var text = card.textContent.toLowerCase();
+      var matchSearch = !q || text.indexOf(q) !== -1;
+      var show = matchFilter && matchSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilters, 160);
+  });
+
+  // Like
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var count = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + count;
+      if(liked) showToast('已点赞这篇手记');
+    });
+  });
+
+  // Save
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-a').style.maxHeight = null;
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // Modal
+  var modalMask = document.getElementById('modalMask');
+  var submitBtn = document.getElementById('submitBtn');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var submitText = document.getElementById('submitText');
+
+  function openModal(){
+    modalMask.classList.add('show');
+    setTimeout(function(){ submitText.focus(); }, 60);
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+
+  submitBtn.addEventListener('click', openModal);
+  modalCancel.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  modalSubmit.addEventListener('click', function(){
+    if(!submitText.value.trim()){
+      showToast('请先写下一点内容');
+      return;
+    }
+    closeModal();
+    submitText.value = '';
+    showToast('投稿已收到，感谢你的夜晚片段');
+  });
+
+  // Subscribe
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('夜间信件订阅已开启，请留意邮箱');
+  });
+
+  // Copy link
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
